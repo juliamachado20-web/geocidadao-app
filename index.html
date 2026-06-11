@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baixar GeoCidadão</title>
+
+    <script>
+        window.onload = function() {
+            const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+            const iosUrl = "https://apps.apple.com/br/app/geocidad%C3%A3o/id1551330770";
+            const androidUrl = "https://play.google.com/store/apps/details?id=br.com.ctmgeo.mobile.servicocidadao";
+
+            if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                window.location.replace(iosUrl);
+            } else if (/android/i.test(userAgent)) {
+                window.location.replace(androidUrl);
+            }
+        };
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            margin: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        .container {
+            max-width: 400px;
+            padding: 20px;
+        }
+
+        a {
+            display: block;
+            margin: 10px 0;
+            padding: 12px;
+            background: #007AFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        a.android {
+            background: #34A853;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Baixar GeoCidadão</h1>
+        <p>Se o redirecionamento não acontecer automaticamente, escolha sua plataforma:</p>
+
+        <a href="https://apps.apple.com/br/app/geocidad%C3%A3o/id1551330770">
+            App Store (iPhone)
+        </a>
+
+        <a class="android" href="https://play.google.com/store/apps/details?id=br.com.ctmgeo.mobile.servicocidadao">
+            Google Play (Android)
+        </a>
+    </div>
+</body>
+</html>
